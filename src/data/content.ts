@@ -15,6 +15,14 @@ export const PEOPLE = {
     name: 'Dawn Foster',
     image: '/images/people/dawn@120px.webp',
   },
+  'daniel': {
+    name: 'Daniel Roe',
+    image: '/images/people/dawn@120px.webp',
+  },
+  'patak': {
+    name: 'Matias Capeletto',
+    image: '/images/people/patak@120px.webp',
+  },
   'mike': {
     name: 'Mike McQuaid',
     image: '/images/people/mike@120px.webp',
