@@ -73,9 +73,11 @@ The data analysed in this report come from a survey promoted to people working i
 
 Responses were analysed using the framework method of thematic analysis. This entails first reading each response closely and sorting them according to the topics they describe, then analysing the responses in each topic area to look for underlying themes that characterise respondents' experiences. For an accessible, in-depth introduction to the framework method, see [Smith and Firth (2011)](https://link-gale-com.eux.idm.oclc.org/apps/doc/A248263371/AONE?u=googlescholar&sid=bookmark-AONE&xid=1079a3ca).
 
-This report discusses the main underlying themes identified in developers' responses using the framework method, giving examples from the dataset for each. At various points throughout the report you can click 'more quotes' to see a few additional responses pertaining to the same theme. Additional quotes are illustrative rather than exhaustive; they do not represent every single response belong to that theme.
+This report discusses the main underlying themes identified in developers' responses using the framework method, giving examples from the dataset for each. At various points throughout the report you can click 'more quotes' to see a few additional responses pertaining to the same theme. Additional quotes are illustrative rather than exhaustive; they do not represent every single response belonging to that theme.
 
 The analysis was conducted by Miranda Heath, a qualitative social science researcher with expertise in the field of mental health among software developers. The findings were presented and discussed at two developer community meetings to provide feedback on whether they fairly represented developers’ experiences and were not overly influenced by the preconceptions and assumptions of the researcher. Multiple community members remarked on how thoroughly they felt the research covered the range of experiences they have had following the rise of AI coding, and none raised any concerns.
+
+AI was not used in any stage of the creation of this report.
 
 ---
 
@@ -146,7 +148,7 @@ They also commonly felt *implicit pressure* to use AI — like they had litt
       the “low performer” category, took away what made my job
       enjoyable in the first place. I get more done, even produce less
       bugs, but my job turned from “problem solving” to “relaying
-      instructions.”
+      instructions.”'.
    </blockquote>
    <blockquote>
       ‘I'm extremely conflicted on using AI morally but I cannot
@@ -161,11 +163,6 @@ They also commonly felt *implicit pressure* to use AI — like they had litt
       ‘I think the most frustrating emotional aspect is that I feel
       immense peer pressure to use them, truly more than anything else
       in my entire life, even if they are not very good.’
-   </blockquote>
-   <blockquote>
-      ‘I think you might have left off something about “is seeing
-      everyone around you talk about their 200 subagent requests
-      making you feel like you need to do more?”’
    </blockquote>
    <blockquote>
       ‘I think I feel more anxious and overwhelmed. I feel like I
@@ -447,7 +444,7 @@ Others felt apparent productivity gains with AI were somewhat illusory, offset b
    </blockquote>
 </details>
 
-This left some developers feeling like their work is ineffectual. This has implications both for developer well-being: *feeling ineffective or incompetent* at work can contribute to burnout ([Maslach et al., 2001](https://www-annualreviews-org.eux.idm.oclc.org/content/journals/10.1146/annurev.psych.52.1.397)).
+This left some developers feeling like their work is ineffectual. This has implications for developer well-being: *feeling ineffective or incompetent* at work can contribute to burnout ([Maslach et al., 2001](https://www-annualreviews-org.eux.idm.oclc.org/content/journals/10.1146/annurev.psych.52.1.397)).
 
 > *‘It's just not quite the same anymore. A different kind of grind that's relentless. You build more yet somehow feel like you're getting less done.’*
 
