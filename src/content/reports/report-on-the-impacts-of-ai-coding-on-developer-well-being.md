@@ -427,7 +427,7 @@ Others felt apparent productivity gains with AI were somewhat illusory, offset b
       wise and in some cases taken longer, even much longer in a few.’
    </blockquote>
    <blockquote>
-      ‘the measurable outcomes of the effort and time and thought I'm
+      ‘The measurable outcomes of the effort and time and thought I'm
       putting in show mixed success. In some cases I build something
       that is really helpful, but in other cases I explore and learn
       deeply while producing very little that I would actually put
@@ -710,6 +710,14 @@ AI-fuelled productivity culture seemed to be giving rise to a workplace dynamic 
       and enthusiasm to make sure my performance review goes well. I'm
       tired, boss.’
    </blockquote>
+   <blockquote>
+      ‘...I review a lot of code from other people in my team who now use AI 
+      for everything, and the quality of the code I review has gone down 
+      massively!! I strongly believe that people feel more productive when 
+      using AI because they do not really review their code. I have to spend 
+      so much longer to review other people's code because of how many logic 
+      errors there are...'
+   </blockquote>
 </details>
 
 The well-being of the people left holding the code review bag is at risk. *Heavy responsibility*, especially over factors that are not entirely within your control, contribute to stress and burnout ([Demerouti et al., 2001](https://doi.apa.org/doi/10.1037/0021-9010.86.3.499), [Maslach et al., 2001](https://www-annualreviews-org.eux.idm.oclc.org/content/journals/10.1146/annurev.psych.52.1.397)).
@@ -750,11 +758,25 @@ This change was often associated with a feeling that work is more fatiguing than
 <details>
    <summary>More quotes</summary>
    <blockquote>
-      ‘I feel like the pressure is always on, because even if I choose to
-      slow down my coworkers seem to be always pushing PRs or reviewing
-      other's PRs. PRs these days are 2000 lines and comments and
-      descriptions are so verbose and there's an expectation to review
-      them even with very less context as everyone is moving so fast...’
+      ‘With coding agents available, there is push to do more and faster. 
+      AI gets things done faster but people are ignoring the later stages 
+      of proper review for correctness etc. AI tends to write lot of slop 
+      which makes reading it hard. Have seen a lot of times that only a 
+      subset of the code written by AI would have been sufficient. De-slopping 
+      is a real challenge. ’
+   </blockquote>
+   <blockquote>
+      ‘...I review a lot of code from other people in my team who now use AI 
+      for everything, and the quality of the code I review has gone down massively!! 
+      I strongly believe that people feel more productive when using AI because they 
+      do not really review their code. I have to spend so much longer to review other 
+      people's code because of how many logic errors there are. On projects where I am 
+      forced to use AI, I feel so productive to start with that I end up really motivated, 
+      but getting my code to a stage that is ready for production actually takes longer 
+      than if I just did the entire thing myself. AI pushes for scope creep, extra features 
+      no one will ever use, and so much complexity that in the end, after hours of 
+      prompting "one more time" to fix it, I end my day feeling dreadful. I no 
+      longer feel excited by my job and I am actively looking for another job.'
    </blockquote>
 </details>
 
@@ -787,6 +809,13 @@ On top of this, because AI makes it possible to open issues and PRs faster than 
    <blockquote>
       ‘I haven't built a side project in months because the sheer volume
       of agentic code just drives me insane.’
+   </blockquote>
+   <blockquote>
+      What I'm exhausted from is reviewing volumes of slop in PRs. The 
+      code is not even worse than my mediocre colleague would have produced 
+      before AI - it's probably even slightly better. It just comes in much 
+      higher volumes now, and I feel like I'm doing all the thinking for him 
+      in these reviews, while he acts as a meat proxy between an agent and myself.
    </blockquote>
 </details>
 
@@ -1388,7 +1417,7 @@ Finally, many feared *losing their developer jobs altogether* as companies incre
    </blockquote>
 </details>
 
-[Mirbabaie et al., (2022)](https://link-springer-com.eux.idm.oclc.org/content/pdf/10.1007/s12525-021-00496-x.pdf) found multiple links between AI and identity threat among IT workers. Our report corroborates and extends this by indicating that AI identity threat is prevalent among software developers and engineers.
+[Mirbabaie et al., (2022)](https://link-springer-com.eux.idm.oclc.org/content/pdf/10.1007/s12525-021-00496-x.pdf) found multiple links between AI and identity threat among IT workers. This report corroborates and extends this finding by indicating that AI identity threat is prevalent among software developers and engineers.
 
 Unresolved identity threat has consequences for mental well-being. It can cause *psychological distress*, undermine *self-esteem*, and lead to people *leaving their profession* ([Petriglieri, 2011](https://www.jstor.org/stable/41318089?seq=1)). This was evident in many developers’ responses.
 
@@ -1821,12 +1850,6 @@ But most of all, respondents felt they were losing their skills because AI keeps
       ‘Sometimes I feel that my actual coding skills are degrading and I am getting
       dumber. I am trying to force myself to do manual coding. It feels so good.’
    </blockquote>
-   <blockquote>
-      ‘I can feel my skills atrophy the more I use ai. I have to refresh my memory
-      much more frequently and I feel just overall less aware of the state of any of
-      my projects because of it. I don't look forward to work and I'm considering
-      walking away after 20 years in the profession.’
-   </blockquote>
 </details>
 
 Moreover, using AI more made respondents less tolerant of the friction of getting stuck, or running up against the boundaries of their understanding. They described a creeping temptation to reach for AI instead of taking the time to work out the information they were missing, and a sense they were 'becoming lazy'.
@@ -2113,9 +2136,7 @@ Working with agents and reviewing agent-generated code can be extremely **cognit
 <details>
    <summary>More quotes</summary>
    <blockquote>
-      ‘...The content is very verbose and frankly exhausting to read. Personally I think
-      this shift is damaging my mental health more than the push to produce an increasing
-      amount of code.’
+      ‘...The content is very verbose and frankly exhausting to read.’
    </blockquote>
    <blockquote>
       ‘...the mind cannot process such a large volume of information at high speed.
@@ -2431,7 +2452,7 @@ Junior respondents in particular described struggling to skill up and demonstrat
    </blockquote>
 </details>
 
-More seasoned developers were also affected by job insecurity fears, describing a reluctance to leave jobs they are unhappy with (often because of changes to their role brought about by AI), for fear of being unable to find a suitable alternative.
+More seasoned developers were also affected by job insecurity fears, describing a reluctance to leave jobs they are unhappy with (often because of changes to their role brought about by AI), for fear of being unable to find a suitable alternative. This suggests developers are becoming increasingly tolerant of working conditions they are unsatisfied with out of a fear that this is as good as it gets.
 
 > *'Used to overall enjoy coding and my job. Now I hate it and dread going to work. Would seriously consider switching industries if I could find something that paid near the same.'*
 
@@ -2464,8 +2485,6 @@ More seasoned developers were also affected by job insecurity fears, describing 
       it evolved to just prompting and stuck in this until I can retire (10-15 years).’
    </blockquote>
 </details>
-
-This suggests developers are becoming increasingly tolerant of working conditions they are unsatisfied with out of a fear that this is as good as it gets.
 
 Several respondents reported having lost their job in AI-related layoffs. Others described struggling more to find work since the AI boom. Psychological research suggests unemployment increases the risk of mental health problems ([Sterud et al., 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12505101/)). Among respondents struggling to find work in the post-AI world, self-esteem and mental well-being was sometimes remarkably low; two even indicated they were having suicidal thoughts.
 
