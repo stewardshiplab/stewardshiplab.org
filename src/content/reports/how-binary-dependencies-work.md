@@ -30,10 +30,9 @@ dependencies that we don't know about, because they are never recorded in a plac
 <a href="https://nesbitt.io/2026/01/13/package-manager-glossary.html#manifest" class="suplink" target="_blank">package manifest</a>.
 This has serious implications for security, and for the
 <a href="https://openpath.quest/2024/the-open-source-sustainability-crisis/" class="suplink" target="_blank">financial sustainability</a>
-of Open Source. I've spoken about these topics
-[at FOSDEM 2026](https://fosdem.org/2026/schedule/event/7NQJNU-binary_dependencies_identifying_the_hidden_packages_we_all_depend_on/),
-and you can learn more about this in
-[my research proposal](https://hackmd.io/@vladh/binary-dependencies).
+of Open Source. My talk
+[at FOSDEM 2026](/reports/binary-dependencies-identifying-the-hidden-packages-we-all-depend-on/)
+has more details on how this status quo could be improved.
 
 But before we can conduct this research, we need to understand how binary dependencies work to begin with. There are
 some interesting questions to ask:
