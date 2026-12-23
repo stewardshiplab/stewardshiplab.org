@@ -148,7 +148,7 @@ They also commonly felt *implicit pressure* to use AI — like they had litt
       the “low performer” category, took away what made my job
       enjoyable in the first place. I get more done, even produce less
       bugs, but my job turned from “problem solving” to “relaying
-      instructions.”'.
+      instructions”.’
    </blockquote>
    <blockquote>
       ‘I'm extremely conflicted on using AI morally but I cannot
