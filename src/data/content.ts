@@ -17,7 +17,7 @@ export const PEOPLE = {
   },
   'daniel': {
     name: 'Daniel Roe',
-    image: '/images/people/dawn@120px.webp',
+    image: '/images/people/daniel@120px.webp',
   },
   'patak': {
     name: 'Matias Capeletto',
